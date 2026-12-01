@@ -645,11 +645,12 @@
       "sizeBytes": 60841379,
       "minAndroid": 28,
       "category": "Auto",
-      "iconUrl": "https://benaoufs2025-png.github.io/Store-cool/icons/coolray-voice.svg"
+      "iconUrl": "https://benaoufs2025-png.github.io/Store-cool/icons/coolray-voice.png"
     }
   ],
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-01-1"
+  "catalogRevision": "2026-12-01-2"
 }
+
