@@ -637,11 +637,11 @@
       "id": "coolray-voice",
       "name": "Coolray Voice",
       "packageName": "fr.coolray.voice",
-      "versionName": "0.2.4",
-      "versionCode": 7,
+      "versionName": "0.2.5",
+      "versionCode": 8,
       "description": "Commande vocale Coolray avec accès aux fonctions de l’écran embarqué.",
-      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/CoolrayVoice-0.2.4-plateforme.apk",
-      "sha256": "c10868a27f38e21419e898a3113bbc276bd647cecfb81ea7ed5a8dbce7c2f2c5",
+      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/CoolrayVoice-0.2.5-plateforme.apk",
+      "sha256": "517fc4a71d7da7dfc21f94f1515575723ad981e608ce4bbfb179f967f4eb5aaa",
       "sizeBytes": 60841379,
       "minAndroid": 28,
       "category": "Auto",
@@ -651,6 +651,6 @@
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-01-2"
+  "catalogRevision": "2026-12-02-1"
 }
 
