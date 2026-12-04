@@ -646,11 +646,25 @@
       "minAndroid": 28,
       "category": "Auto",
       "iconUrl": "https://benaoufs2025-png.github.io/Store-cool/icons/coolray-voice.png"
+    },
+    {
+      "id": "yacine-tv-mod",
+      "name": "Yacine TV Mod",
+      "packageName": "ver3.ycntivi.off",
+      "versionName": "3.4",
+      "versionCode": 12,
+      "description": "Yacine TV v3.4 pour regarder des chaînes et contenus multimédias.",
+      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/YacineTVMod_v3.4.apk",
+      "sha256": "0b7eb336961cd951bc421d487d5c0524f90a6ebe574820ea509f5a254ac68f54",
+      "sizeBytes": 11106307,
+      "minAndroid": 21,
+      "category": "Multimédia",
+      "iconUrl": "https://benaoufs2025-png.github.io/Store-cool/icons/yacine-tv-mod.png"
     }
   ],
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-02-1"
+  "catalogRevision": "2026-12-05-1"
 }
 
