@@ -525,11 +525,11 @@
       "id": "drama-live",
       "name": "Drama Live",
       "packageName": "com.livedrama.app",
-      "versionName": "26",
+      "versionName": "28",
       "versionCode": 2147483647,
-      "description": "Drama Live v26, mis à jour pour le divertissement sur l’écran du Coolray.",
-      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/Drama-Live-v26.apk",
-      "sha256": "6ef8412912aeec8dd804fac711305b43a027570e80ce22155c29fbbeb4c8e1d3",
+      "description": "Drama Live v28 pour le divertissement sur l’écran du Coolray.",
+      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/Drama-Live-v28.apk",
+      "sha256": "0af8d6ce52f19d7d2fa7ee6ab138220cad2c58938b329b64aa095c511d01d55e",
       "sizeBytes": 30724542,
       "minAndroid": 16,
       "category": "Multimédia",
@@ -665,6 +665,6 @@
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-05-1"
+  "catalogRevision": "2026-12-06-1"
 }
 
