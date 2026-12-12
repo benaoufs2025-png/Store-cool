@@ -3,6 +3,32 @@
   "name": "CoolStore · Coolray",
   "apps": [
     {
+      "id": "coolray-hub",
+      "name": "Coolray Hub",
+      "packageName": "com.Chouaib.CoolrayHub",
+      "versionName": "1.68",
+      "versionCode": 68,
+      "description": "Coolray Hub, édition v6.8.",
+      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/CoolrayHub_v6.8.apk",
+      "sha256": "a976841c7dacffdb4f6f395cbc7df354ce6a4cd6f85ee82a6448ec3e28c6be5b",
+      "sizeBytes": 32906353,
+      "minAndroid": 28,
+      "category": "Auto"
+    },
+    {
+      "id": "youtube-morphe",
+      "name": "YouTube Morphe",
+      "packageName": "app.morphe.android.youtube",
+      "versionName": "21.13.164",
+      "versionCode": 1561063732,
+      "description": "Édition Morphe de YouTube.",
+      "apkUrl": "https://github.com/benaoufs2025-png/Store-cool/releases/download/apps-v8/YouTube-Morphe-21.13.164.apk",
+      "sha256": "fd73ab5961fc3d6856d3286e157e41239acb28d20ba1c42a51b788dec0796607",
+      "sizeBytes": 195227046,
+      "minAndroid": 28,
+      "category": "Multimédia"
+    },
+    {
       "id": "coolstore",
       "name": "CoolStore",
       "packageName": "fr.coolray.coolstore",
@@ -665,6 +691,6 @@
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-06-1"
+  "catalogRevision": "2026-12-12-1"
 }
 
