@@ -328,12 +328,12 @@
       "id": "sunray-toolkit",
       "name": "Sunray Toolkit",
       "packageName": "com.dmkcv.sunray",
-      "versionName": "1.4.2",
-      "versionCode": 122,
+      "versionName": "1.4.6",
+      "versionCode": 126,
       "description": "Boîte à outils Sunray pour le système embarqué.",
-      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/sunray-prerelease-1.4.2-122.apk",
-      "sha256": "8896a7281668ff57c39d794c096399b2a7bd78564106834974d609a76256a0de",
-      "sizeBytes": 8074048,
+      "apkUrl": "https://benaoufs2025-png.github.io/Store-cool/sunray-release-1.4.6-126.apk",
+      "sha256": "ffea478e8fe75dc081e74c24d5580c66b03358dfeceedf6b6d48bfefbdf2adb6",
+      "sizeBytes": 8304035,
       "minAndroid": 28,
       "category": "Auto",
       "iconUrl": "https://benaoufs2025-png.github.io/Store-cool/icons/sunray-toolkit.png"
@@ -693,6 +693,6 @@
   "forceStoreUpdate": true,
   "minimumStoreVersionCode": 25,
   "termsVersion": 2,
-  "catalogRevision": "2026-12-12-4"
+  "catalogRevision": "2026-12-25-1"
 }
 
